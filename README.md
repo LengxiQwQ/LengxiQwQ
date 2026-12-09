@@ -36,8 +36,6 @@ A Windows toolkit for cross-vendor Live Photo / Motion Photo formats, focused on
   <a href="https://apps.microsoft.com/detail/9n3d1qnrtvch?referrer=appbadge&mode=full"><img src="https://img.shields.io/badge/Microsoft%20Store-Download-0078D4?style=flat-square&logo=microsoftstore&logoColor=white" /></a>
 </p>
 
-> **Windows / WinUI 3** · **C# UI** · **C++ media core**
-
 ### 🎵 [Playlist Out（把你的歌单带走）](https://github.com/LengxiQwQ/playlistout)
 
 Playlist parser and multi-format exporter for major music platforms, supporting TXT, CSV, Excel, JSON, and more.
