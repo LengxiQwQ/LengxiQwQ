@@ -65,11 +65,11 @@ A personal blog documenting code, software engineering, reverse engineering, and
 </p>
 
 <!-- BLOG-POST-LIST:START -->
+- 📝 [四个月没发新版本了，其实我把 Live Photo Box 重做了一遍](https://lengxiqwq.com/posts/%E5%9B%9B%E4%B8%AA%E6%9C%88%E6%B2%A1%E5%8F%91%E6%96%B0%E7%89%88%E6%9C%AC%E4%BA%86%E5%85%B6%E5%AE%9E%E6%88%91%E6%8A%8A-live-photo-box-%E9%87%8D%E5%81%9A%E4%BA%86%E4%B8%80%E9%81%8D/) - `2026-12-11`
+- 📝 [Playlist Out 又更新了，这次连网站都重新折腾了一遍](https://lengxiqwq.com/posts/playlist-out-%E5%8F%88%E6%9B%B4%E6%96%B0%E4%BA%86%E8%BF%99%E6%AC%A1%E8%BF%9E%E7%BD%91%E7%AB%99%E9%83%BD%E9%87%8D%E6%96%B0%E6%8A%98%E8%85%BE%E4%BA%86%E4%B8%80%E9%81%8D/) - `2026-12-11`
 - 📝 [茶室点歌台：在博客里搭建多人同步听歌系统](https://lengxiqwq.com/posts/%E8%8C%B6%E5%AE%A4%E7%82%B9%E6%AD%8C%E5%8F%B0%E5%9C%A8%E5%8D%9A%E5%AE%A2%E9%87%8C%E4%B8%80%E8%B5%B7%E5%90%AC%E6%AD%8C%E6%98%AF%E6%80%8E%E6%A0%B7%E5%AE%9E%E7%8E%B0%E7%9A%84/) - `2026-11-23`
 - 📝 [博客聊天室终于上线啦！聊聊折磨记录](https://lengxiqwq.com/posts/%E5%8D%9A%E5%AE%A2%E8%81%8A%E5%A4%A9%E5%AE%A4%E4%B8%8A%E7%BA%BF%E4%BA%86%E9%A1%BA%E4%BE%BF%E8%81%8A%E8%81%8A%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95/) - `2026-11-23`
-- 📝 [Apple Music Windows 真是拉了坨大的](https://lengxiqwq.com/posts/apple-music-windows-%E7%9C%9F%E6%98%AF%E6%8B%89%E4%BA%86%E5%9D%A8%E5%A4%A7%E7%9A%84/) - `2026-10-30`
-- 📝 [给软件换个图标，怎么比写软件还难？](https://lengxiqwq.com/posts/%E7%BB%99%E8%BD%AF%E4%BB%B6%E6%8D%A2%E4%B8%AA%E5%9B%BE%E6%A0%87%E6%80%8E%E4%B9%88%E6%AF%94%E5%86%99%E8%BD%AF%E4%BB%B6%E8%BF%98%E9%9A%BE/) - `2026-10-26`
-- 📝 [评论系统 Twikoo 好多 bug！被迫换成了 Waline](https://lengxiqwq.com/posts/%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F-twikoo-%E5%A5%BD%E5%A4%9A-bug%E8%A2%AB%E8%BF%AB%E6%8D%A2%E6%88%90%E4%BA%86-waline/) - `2026-10-22`<!-- BLOG-POST-LIST:END -->
+- 📝 [Apple Music Windows 真是拉了坨大的](https://lengxiqwq.com/posts/apple-music-windows-%E7%9C%9F%E6%98%AF%E6%8B%89%E4%BA%86%E5%9D%A8%E5%A4%A7%E7%9A%84/) - `2026-10-30`<!-- BLOG-POST-LIST:END -->
 
 <p align="right">
   <sub><a href="https://lengxiqwq.com/posts">👉 前往博客阅读更多文章 / View More Posts →</a></sub>
